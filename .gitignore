@@ -1,0 +1,15 @@
+# Game data is large and comes from Lichess; never commit it.
+# (Only the top-level data folder: tests/data holds a tiny hand-written sample.)
+/data/
+*.pgn.zst
+*.part
+*.parquet
+
+# Benchmark scores are regenerated from the data; commit a result on purpose
+# (git add -f) when it is a record we want to keep, such as the week-3 checkpoint.
+results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

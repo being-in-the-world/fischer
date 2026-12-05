@@ -1,0 +1,6 @@
+# Week 1. Install with: python -m pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.1
+zstandard>=0.22   # reads the compressed Lichess files
+pyarrow>=15       # saves move rows as Parquet
+chess>=1.10       # python-chess; only needed for --fen (positions for Maia-2 in week 2)
